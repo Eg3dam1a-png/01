@@ -1,0 +1,10 @@
+# 构建产物
+build/
+*.apk.idsig
+
+# 签名密钥（build.bat 会自动生成）
+debug.keystore
+
+# 日志与临时文件
+*.log
+.stubcheck/
